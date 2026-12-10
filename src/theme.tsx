@@ -230,9 +230,8 @@ export const CaptionBar: React.FC<{
     >
       <div
         style={{
-          backgroundColor: "rgba(5, 6, 10, 0.78)",
-          border: "1px solid rgba(255,255,255,0.14)",
-          backdropFilter: "blur(12px)",
+          backgroundColor: "rgba(5, 6, 10, 0.88)",
+          border: "1px solid rgba(255,255,255,0.16)",
           borderRadius: 18,
           padding: "16px 32px",
           display: "flex",
