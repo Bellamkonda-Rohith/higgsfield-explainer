@@ -1,0 +1,32 @@
+{
+  "beat1": {
+    "file": "audio/vo30/beat1.mp3",
+    "text": "Every AI video tool feels like a gamble. One prompt, random drift, zero control.",
+    "audioDurationSec": 6.24,
+    "durationFrames": 198
+  },
+  "beat2": {
+    "file": "audio/vo30/beat2.mp3",
+    "text": "Higgsfield changes that, uniting Seedance, Kling, and Veo in one directed studio.",
+    "audioDurationSec": 6.408,
+    "durationFrames": 203
+  },
+  "beat3": {
+    "file": "audio/vo30/beat3.mp3",
+    "text": "Lock your character with Soul ID, dial in real camera moves, and test in draft mode first.",
+    "audioDurationSec": 5.784,
+    "durationFrames": 185
+  },
+  "beat4": {
+    "file": "audio/vo30/beat4.mp3",
+    "text": "Then extend your shot into 4K commercials, anime transfers, or synced dialogue.",
+    "audioDurationSec": 5.568,
+    "durationFrames": 178
+  },
+  "beat5": {
+    "file": "audio/vo30/beat5.mp3",
+    "text": "Stop rolling the dice. Direct your cinema with Higgsfield.",
+    "audioDurationSec": 3.576,
+    "durationFrames": 118
+  }
+}
