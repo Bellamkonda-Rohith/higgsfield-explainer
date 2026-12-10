@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, staticFile } from "remotion";
+import { AbsoluteFill } from "remotion";
 import { TransitionSeries, linearTiming } from "@remotion/transitions";
 import { wipe } from "@remotion/transitions/wipe";
 import { slide } from "@remotion/transitions/slide";
@@ -24,12 +24,6 @@ export const AMARAVATI_TOTAL_FRAMES =
 export const AmaravatiShort: React.FC = () => {
   return (
     <AbsoluteFill style={{ backgroundColor: "#0B1120" }}>
-      <Audio
-        src={staticFile("audio/sfx/ambient-bed.wav")}
-        loop
-        volume={0.14}
-      />
-
       <TransitionSeries>
         <TransitionSeries.Sequence durationInFrames={manifest.beat1.durationFrames}>
           <AmaravatiBeat1 />

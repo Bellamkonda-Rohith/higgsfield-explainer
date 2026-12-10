@@ -41,10 +41,10 @@ export const AmaravatiBeat5: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: GT.dark, opacity: fadeOut }}>
       <Audio src={staticFile(beat.file)} volume={1} />
       <Sequence from={0}>
-        <Audio src={staticFile("audio/sfx/sub-drop.wav")} volume={0.65} />
+        <Audio src={staticFile("audio/sfx-pro/impact.ogg")} volume={0.75} />
       </Sequence>
       <Sequence from={35}>
-        <Audio src={staticFile("audio/sfx/chime.wav")} volume={0.65} />
+        <Audio src={staticFile("audio/sfx-pro/pop.ogg")} volume={0.7} />
       </Sequence>
 
       {/* Split Screen Top (Satellite) + Bottom (3D City) */}

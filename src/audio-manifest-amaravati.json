@@ -1,32 +1,32 @@
 {
   "beat1": {
-    "file": "audio/vo_amaravati/beat1.mp3",
-    "text": "Oka khali bhoomi lo, 217 square kilometers Amaravati capital city ni ela plan chesaro telusa?",
-    "audioDurationSec": 7.68,
-    "durationFrames": 241
+    "file": "audio/vo_amaravati_gemini/beat1.wav",
+    "text": "Oka khali bhoomi meeda, 217 square kilometers capital city ni zero nunchi ela design chesaro telusa?",
+    "audioDurationSec": 7.86,
+    "durationFrames": 247
   },
   "beat2": {
-    "file": "audio/vo_amaravati/beat2.mp3",
-    "text": "2014 bifurcation tarvata, Krishna River pakkana 29 villages farmers 34 thousand acres voluntary ga pool chesaru.",
-    "audioDurationSec": 9.864,
-    "durationFrames": 307
+    "file": "audio/vo_amaravati_gemini/beat2.wav",
+    "text": "Krishna River pakkana, Prakasam Barrage daggaralo, 29 villages farmers 34,000 acres voluntary ga pool chesaru.",
+    "audioDurationSec": 10.5,
+    "durationFrames": 326
   },
   "beat3": {
-    "file": "audio/vo_amaravati/beat3.mp3",
-    "text": "Andulo 9 Theme Cities design chesaru: Government, Justice, Finance, Knowledge, mariyu Health City.",
-    "audioDurationSec": 7.56,
-    "durationFrames": 238
+    "file": "audio/vo_amaravati_gemini/beat3.wav",
+    "text": "Foster and Partners design chesina Capitol Complex lo 60% space greenery mariyu lakes kosame!",
+    "audioDurationSec": 9.63,
+    "durationFrames": 300
   },
   "beat4": {
-    "file": "audio/vo_amaravati/beat4.mp3",
-    "text": "Prati zone walk-to-work concept tho, riverfront promenades mariyu smart transit tho connect avtundi.",
-    "audioDurationSec": 7.104,
-    "durationFrames": 224
+    "file": "audio/vo_amaravati_gemini/beat4.wav",
+    "text": "Freshwater lake madhyalo 250m iconic Assembly tower, chuttu 9 Theme Cities \u2014 Justice, Finance, Tech, Health!",
+    "audioDurationSec": 8.1,
+    "durationFrames": 254
   },
   "beat5": {
     "file": "audio/vo_amaravati/beat5.mp3",
-    "text": "Idi India lo biggest greenfield capital experiment. Follow for more 3D explainers.",
-    "audioDurationSec": 7.08,
-    "durationFrames": 223
+    "text": "Idi India lo biggest greenfield capital experiment. Follow for more 3D explainers!",
+    "audioDurationSec": 7.032,
+    "durationFrames": 222
   }
 }

@@ -28,10 +28,10 @@ export const AmaravatiBeat4: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: GT.dark }}>
       <Audio src={staticFile(beat.file)} volume={1} />
       <Sequence from={0}>
-        <Audio src={staticFile("audio/sfx/whoosh.wav")} volume={0.6} />
+        <Audio src={staticFile("audio/sfx-pro/riser.ogg")} volume={0.55} />
       </Sequence>
       <Sequence from={40}>
-        <Audio src={staticFile("audio/sfx/ui-pop.wav")} volume={0.6} />
+        <Audio src={staticFile("audio/sfx-pro/pop.ogg")} volume={0.65} />
       </Sequence>
 
       <Img
@@ -69,13 +69,13 @@ export const AmaravatiBeat4: React.FC = () => {
 
       <GTWatermark />
       <GTHeroStat
-        topLabel="WALK-TO-WORK"
-        subLabel="RIVERFRONT + SMART TRANSIT"
+        topLabel="250M ASSEMBLY"
+        subLabel="₹661 CR SPIRE · 9 THEME CITIES"
         delay={4}
       />
 
       <GTPillCallout
-        label="ASSEMBLY CORE"
+        label="250M ICONIC TOWER"
         x={540}
         y={680}
         dotX={540}

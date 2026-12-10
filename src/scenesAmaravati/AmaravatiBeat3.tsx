@@ -45,13 +45,13 @@ export const AmaravatiBeat3: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: GT.dark }}>
       <Audio src={staticFile(beat.file)} volume={1} />
       <Sequence from={0}>
-        <Audio src={staticFile("audio/sfx/shutter.wav")} volume={0.65} />
+        <Audio src={staticFile("audio/sfx-pro/click.ogg")} volume={0.7} />
       </Sequence>
       <Sequence from={30}>
-        <Audio src={staticFile("audio/sfx/ui-pop.wav")} volume={0.6} />
+        <Audio src={staticFile("audio/sfx-pro/pop.ogg")} volume={0.65} />
       </Sequence>
       <Sequence from={75}>
-        <Audio src={staticFile("audio/sfx/ui-pop.wav")} volume={0.6} />
+        <Audio src={staticFile("audio/sfx-pro/tick.ogg")} volume={0.65} />
       </Sequence>
 
       <Img
@@ -73,8 +73,8 @@ export const AmaravatiBeat3: React.FC = () => {
 
       <GTWatermark />
       <GTHeroStat
-        topLabel="9 THEME CITIES"
-        subLabel="SECTOR-BASED MASTERPLAN"
+        topLabel="60% GREEN & BLUE"
+        subLabel="FOSTER + PARTNERS CAPITOL SPINE"
         delay={4}
       />
 

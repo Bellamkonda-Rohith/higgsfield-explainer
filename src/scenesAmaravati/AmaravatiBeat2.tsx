@@ -37,10 +37,10 @@ export const AmaravatiBeat2: React.FC = () => {
     <AbsoluteFill style={{ backgroundColor: GT.dark }}>
       <Audio src={staticFile(beat.file)} volume={1} />
       <Sequence from={0}>
-        <Audio src={staticFile("audio/sfx/whoosh.wav")} volume={0.6} />
+        <Audio src={staticFile("audio/sfx-pro/whoosh.ogg")} volume={0.65} />
       </Sequence>
       <Sequence from={75}>
-        <Audio src={staticFile("audio/sfx/ui-pop.wav")} volume={0.65} />
+        <Audio src={staticFile("audio/sfx-pro/pop.ogg")} volume={0.7} />
       </Sequence>
 
       <Img
