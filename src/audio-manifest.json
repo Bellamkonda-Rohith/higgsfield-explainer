@@ -1,0 +1,44 @@
+{
+  "beat1": {
+    "file": "audio/vo/beat1.mp3",
+    "text": "Most AI video tools feel like a slot machine. You type a prompt, cross your fingers, and pray the camera doesn't drift. Higgsfield AI changes that, turning prompts into directed cinema.",
+    "audioDurationSec": 12.144,
+    "durationFrames": 381,
+    "words": []
+  },
+  "beat2": {
+    "file": "audio/vo/beat2.mp3",
+    "text": "Instead of locking you into one model, Higgsfield puts Seedance, Kling, Veo, and its own physics engines in a single workspace. Pick the exact brain your shot needs.",
+    "audioDurationSec": 11.328,
+    "durationFrames": 357,
+    "words": []
+  },
+  "beat3": {
+    "file": "audio/vo/beat3.mp3",
+    "text": "Here is how to use it. Start in Video or Cinema Studio, drop in a reference image, and lock your character with Soul ID. Then dial in real camera moves: focal length, push-ins, and crane shots.",
+    "audioDurationSec": 12.552,
+    "durationFrames": 394,
+    "words": []
+  },
+  "beat4": {
+    "file": "audio/vo/beat4.mp3",
+    "text": "Pro tip: test your prompt in draft mode first to save credits. Once the motion clicks, extend scenes forward or backward in Cinema Studio to build full multi-shot stories.",
+    "audioDurationSec": 10.968,
+    "durationFrames": 346,
+    "words": []
+  },
+  "beat5": {
+    "file": "audio/vo/beat5.mp3",
+    "text": "And the outputs? Watermark-free 1080p and 4K-ready clips, from photorealistic commercials to anime style transfers with Genjutsu, and synced dialogue in Lipsync Studio.",
+    "audioDurationSec": 12.48,
+    "durationFrames": 391,
+    "words": []
+  },
+  "beat6": {
+    "file": "audio/vo/beat6.mp3",
+    "text": "Stop rolling the dice on AI video. Start directing it with Higgsfield.",
+    "audioDurationSec": 4.68,
+    "durationFrames": 157,
+    "words": []
+  }
+}
